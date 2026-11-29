@@ -10,5 +10,5 @@
 Thanks for visiting my profile! 😊
 ### 🤝 Let's Connect
 
-- 💼 LinkedIn: [Connect with me](www.linkedin.com/in/pinki-ray)
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/pinki-ray/)
 - 💻 GitHub: [My GitHub Profile](https://github.com/pabitrarayy)
